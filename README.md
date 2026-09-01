@@ -60,7 +60,7 @@ The objectives of this project are:
 The main interface allows the user to select and upload a retinal fundus image before running the disease classification model.
 
 <p align="center">
-  <img src="Main%20page%20before%20analysis.png" alt="Main Page Before Analysis" width="800">
+  <img src="screenshots/Main%20page%20before%20analysis.png" alt="Main Page Before Analysis" width="800">
 </p>
 
 ### Main Page After Analysis
@@ -68,7 +68,7 @@ The main interface allows the user to select and upload a retinal fundus image b
 After processing the retinal fundus image, the system displays the predicted retinal disease together with the model's prediction results.
 
 <p align="center">
-  <img src="Main%20page%20after%20analysis.png" alt="Main Page After Analysis" width="800">
+  <img src="screenshots/Main%20page%20after%20analysis.png" alt="Main Page After Analysis" width="800">
 </p>
 
 ### Retinal Disease Dataset
@@ -76,7 +76,7 @@ After processing the retinal fundus image, the system displays the predicted ret
 The dataset contains retinal fundus images belonging to four retinal disease categories and is used for training the image classification model.
 
 <p align="center">
-  <img src="Dataset%20of%20all%204%20retinal%20disease%20retrieved%20from%20Kaggle.png" alt="Retinal Disease Dataset" width="800">
+  <img src="screenshots/Dataset%20of%20all%204%20retinal%20disease%20retrieved%20from%20Kaggle.png" alt="Retinal Disease Dataset" width="800">
 </p>
 
 ### Model Training Using Teachable Machine
@@ -84,7 +84,7 @@ The dataset contains retinal fundus images belonging to four retinal disease cat
 Google Teachable Machine was used to organise the retinal image classes and train the image classification model.
 
 <p align="center">
-  <img src="Using%20Teachable%20Machine%20to%20train%20the%20model.png" alt="Training Model Using Teachable Machine" width="800">
+  <img src="screenshots/Using%20Teachable%20Machine%20to%20train%20the%20model.png" alt="Training Model Using Teachable Machine" width="800">
 </p>
 
 ---
@@ -119,10 +119,11 @@ Retinal-Disease-Detection/
 ├── report/
 │   └── Supporting project documentation
 │
-├── Using Teachable Machine to train the model.png
-├── Dataset of all 4 retinal disease retrieved from Kaggle.png
-├── Main page after analysis.png
-├── Main page before analysis.png
+├── screenshots/
+│   ├── Dataset of all 4 retinal disease retrieved from Kaggle.png
+│   ├── Main page after analysis.png
+│   ├── Main page before analysis.png
+│   └── Using Teachable Machine to train the model.png
 │
 ├── labels.txt
 │   └── Retinal disease class labels
@@ -162,19 +163,27 @@ The retinal fundus image dataset was obtained from **Kaggle** and contains image
 
 The images were organised according to their respective classes before being used for model training.
 
+<p align="center">
+  <img src="screenshots/Dataset%20of%20all%204%20retinal%20disease%20retrieved%20from%20Kaggle.png" alt="Retinal Disease Dataset" width="800">
+</p>
+
 ### Model Training
 
 **Google Teachable Machine** was used to train the image classification model.
 
-The general training process involved:
+The training process involved:
 
 1. Collecting retinal fundus images from the dataset.
 2. Organising the images into their respective disease classes.
-3. Uploading the classified images into Teachable Machine.
+3. Uploading the classified images into Google Teachable Machine.
 4. Training the image classification model.
 5. Exporting the trained model.
 6. Integrating the exported model into the Python desktop application.
 7. Using TensorFlow to perform predictions on newly uploaded retinal images.
+
+<p align="center">
+  <img src="screenshots/Using%20Teachable%20Machine%20to%20train%20the%20model.png" alt="Google Teachable Machine Model Training" width="800">
+</p>
 
 ---
 
@@ -221,7 +230,7 @@ Using compatible versions is recommended to avoid TensorFlow dependency or model
 
 ## Model
 
-The trained deep-learning model is stored using the **TensorFlow SavedModel** format.
+The trained deep-learning model is stored using the **TensorFlow SavedModel** format:
 
 ```text
 model/
